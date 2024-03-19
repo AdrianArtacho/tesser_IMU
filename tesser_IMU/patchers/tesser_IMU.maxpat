@@ -12,7 +12,7 @@
 		"classnamespace" : "box",
 		"rect" : [ 56.0, 87.0, 1169.0, 929.0 ],
 		"bglocked" : 0,
-		"openinpresentation" : 0,
+		"openinpresentation" : 1,
 		"default_fontsize" : 12.0,
 		"default_fontface" : 0,
 		"default_fontname" : "Arial",
@@ -612,15 +612,13 @@
 , 			{
 				"box" : 				{
 					"id" : "obj-73",
-					"linecount" : 2,
 					"maxclass" : "message",
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 140.0, 736.0, 50.0, 35.0 ],
+					"patching_rect" : [ 140.0, 736.0, 50.0, 22.0 ],
 					"presentation" : 1,
 					"presentation_rect" : [ 145.0, 109.0, 78.0, 22.0 ],
-					"text" : "CC 24 123",
 					"textjustification" : 1
 				}
 
@@ -2817,7 +2815,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "" ],
 									"patching_rect" : [ 280.5, 8.0, 281.5, 62.0 ],
-									"text" : "260.94\\,-1.5899999\\,1.15\\,-0.0012217305\\,0.0012217305\\,0.0\r\n"
+									"text" : "260.94\\,-1.5899999\\,1.15\\,-0.0012217305\\,0.0012217305\\,0.0"
 								}
 
 							}
@@ -3979,7 +3977,8 @@
 			}
 , 			{
 				"name" : "helpdetails.js",
-				"bootpath" : "C74:/help/resources",
+				"bootpath" : "/Volumes/EXTERN/Max PROJECTS/tesserakt/tesser_IMU/tesser_IMU/code",
+				"patcherrelativepath" : "../code",
 				"type" : "TEXT",
 				"implicit" : 1
 			}
