@@ -40,6 +40,75 @@
 		"assistshowspatchername" : 0,
 		"boxes" : [ 			{
 				"box" : 				{
+					"id" : "obj-46",
+					"maxclass" : "newobj",
+					"numinlets" : 1,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 171.0, 704.0, 73.0, 22.0 ],
+					"text" : "prepend CC"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-45",
+					"linecount" : 2,
+					"maxclass" : "message",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 74.0, 62.5, 362.0, 35.0 ],
+					"text" : ";\rmax launchbrowser https://bitbucket.org/AdrianArtacho/tesser_imu"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"id" : "obj-41",
+					"linecount" : 2,
+					"maxclass" : "message",
+					"numinlets" : 2,
+					"numoutlets" : 1,
+					"outlettype" : [ "" ],
+					"patching_rect" : [ 394.0, 171.0, 97.0, 35.0 ],
+					"text" : ";\rmax maxwindow"
+				}
+
+			}
+, 			{
+				"box" : 				{
+					"fontsize" : 13.0,
+					"id" : "obj-35",
+					"maxclass" : "live.text",
+					"mode" : 0,
+					"numinlets" : 1,
+					"numoutlets" : 2,
+					"outlettype" : [ "", "" ],
+					"parameter_enable" : 1,
+					"patching_rect" : [ 394.0, 139.0, 71.0, 15.0 ],
+					"presentation" : 1,
+					"presentation_rect" : [ 145.0, 133.0, 78.0, 20.0 ],
+					"saved_attribute_attributes" : 					{
+						"valueof" : 						{
+							"parameter_enum" : [ "val1", "val2" ],
+							"parameter_invisible" : 2,
+							"parameter_linknames" : 1,
+							"parameter_longname" : "console_button",
+							"parameter_mmax" : 1,
+							"parameter_shortname" : "console_button",
+							"parameter_type" : 2
+						}
+
+					}
+,
+					"text" : "raw input",
+					"varname" : "console_button"
+				}
+
+			}
+, 			{
+				"box" : 				{
 					"id" : "obj-33",
 					"maxclass" : "message",
 					"numinlets" : 2,
@@ -543,14 +612,15 @@
 , 			{
 				"box" : 				{
 					"id" : "obj-73",
+					"linecount" : 2,
 					"maxclass" : "message",
 					"numinlets" : 2,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 140.0, 736.0, 50.0, 22.0 ],
+					"patching_rect" : [ 140.0, 736.0, 50.0, 35.0 ],
 					"presentation" : 1,
-					"presentation_rect" : [ 145.0, 111.0, 78.0, 22.0 ],
-					"text" : "104 41",
+					"presentation_rect" : [ 145.0, 109.0, 78.0, 22.0 ],
+					"text" : "CC 24 123",
 					"textjustification" : 1
 				}
 
@@ -562,7 +632,7 @@
 					"numinlets" : 0,
 					"numoutlets" : 1,
 					"outlettype" : [ "" ],
-					"patching_rect" : [ 127.0, 654.0, 62.0, 22.0 ],
+					"patching_rect" : [ 251.0, 680.0, 62.0, 22.0 ],
 					"text" : "r ---CCout"
 				}
 
@@ -1030,7 +1100,7 @@
 					"numoutlets" : 2,
 					"outlettype" : [ "", "" ],
 					"parameter_enable" : 1,
-					"patching_rect" : [ 389.0, 92.0, 71.0, 15.0 ],
+					"patching_rect" : [ 74.0, 35.0, 71.0, 15.0 ],
 					"presentation" : 1,
 					"presentation_rect" : [ 145.0, 12.0, 78.0, 20.0 ],
 					"saved_attribute_attributes" : 					{
@@ -1211,7 +1281,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "" ],
 									"patching_rect" : [ 475.0, 249.0, 81.0, 35.0 ],
-									"text" : "-0.002443 0. -0.001222"
+									"text" : "-0.001222 0.001222 0."
 								}
 
 							}
@@ -1272,7 +1342,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "" ],
 									"patching_rect" : [ 190.0, 352.0, 89.0, 35.0 ],
-									"text" : "-1.59 1.16 0."
+									"text" : "-1.59 1.15 0."
 								}
 
 							}
@@ -2362,7 +2432,7 @@
 													"numoutlets" : 1,
 													"outlettype" : [ "" ],
 													"patching_rect" : [ 569.0, 213.0, 144.0, 35.0 ],
-													"text" : "260.86 -1.59 1.16 -0.002443 0. -0.001222"
+													"text" : "260.94 -1.59 1.15 -0.001222 0.001222 0."
 												}
 
 											}
@@ -2747,7 +2817,7 @@
 									"numoutlets" : 1,
 									"outlettype" : [ "" ],
 									"patching_rect" : [ 280.5, 8.0, 281.5, 62.0 ],
-									"text" : "260.86\\,-1.5899999\\,1.16\\,-0.002443461\\,0.0\\,-0.0012217305\r\n"
+									"text" : "260.94\\,-1.5899999\\,1.15\\,-0.0012217305\\,0.0012217305\\,0.0\r\n"
 								}
 
 							}
@@ -3177,6 +3247,13 @@
 			}
 , 			{
 				"patchline" : 				{
+					"destination" : [ "obj-41", 0 ],
+					"source" : [ "obj-35", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
 					"destination" : [ "obj-112", 0 ],
 					"source" : [ "obj-36", 0 ]
 				}
@@ -3219,8 +3296,22 @@
 			}
 , 			{
 				"patchline" : 				{
+					"destination" : [ "obj-73", 1 ],
+					"source" : [ "obj-46", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
 					"destination" : [ "obj-2", 0 ],
 					"source" : [ "obj-5", 0 ]
+				}
+
+			}
+, 			{
+				"patchline" : 				{
+					"destination" : [ "obj-45", 0 ],
+					"source" : [ "obj-6", 0 ]
 				}
 
 			}
@@ -3241,7 +3332,7 @@
 			}
 , 			{
 				"patchline" : 				{
-					"destination" : [ "obj-73", 1 ],
+					"destination" : [ "obj-46", 0 ],
 					"order" : 1,
 					"source" : [ "obj-71", 0 ]
 				}
@@ -3361,6 +3452,7 @@
 			"obj-12" : [ "readme_settings", "readme_settings", 0 ],
 			"obj-23" : [ "textedit", "textedit", 0 ],
 			"obj-29" : [ "port_numbox", "port_numbox", 0 ],
+			"obj-35" : [ "console_button", "console_button", 0 ],
 			"obj-37" : [ "readme_button[1]", "readme_button", 0 ],
 			"obj-6" : [ "readme_button", "readme_button", 0 ],
 			"obj-66::obj-20" : [ "live.numbox[1]", "live.numbox", 0 ],
