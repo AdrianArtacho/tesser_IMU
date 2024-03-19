@@ -2,7 +2,7 @@
 	"name" : "tesser_IMU",
 	"version" : 1,
 	"creationdate" : 3793610940,
-	"modificationdate" : 3793698954,
+	"modificationdate" : 3793699131,
 	"viewrect" : [ -300.0, 62.0, 300.0, 500.0 ],
 	"autoorganize" : 1,
 	"hideprojectwindow" : 0,
@@ -30,22 +30,26 @@
 ,
 		"code" : 		{
 			"helpdetails.js" : 			{
-				"kind" : "javascript"
+				"kind" : "javascript",
+				"local" : 1
 			}
 
 		}
 ,
 		"externals" : 		{
 			"mxj.mxo" : 			{
-				"kind" : "object"
+				"kind" : "object",
+				"local" : 1
 			}
 ,
 			"shell.mxe64" : 			{
-				"kind" : "object"
+				"kind" : "object",
+				"local" : 1
 			}
 ,
 			"shell.mxo" : 			{
-				"kind" : "object"
+				"kind" : "object",
+				"local" : 1
 			}
 
 		}
